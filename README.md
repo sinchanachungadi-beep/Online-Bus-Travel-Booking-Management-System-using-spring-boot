@@ -19,27 +19,8 @@ An upgraded, full-stack Online Bus Ticket Booking Management System built on the
 - **Cancel & Permanent Delete:** Cancel bookings (status → `CANCELLED`, seats released immediately) or permanently delete records with confirmation dialogs and registered-contact verification.
 - **Manage Buses, Customers & Reports:** Full fleet CRUD, aggregated customer directory, route analytics, CSV export, and customer inquiry viewer.
 
-## Preserved Legacy Endpoints
-All original endpoints under `/api/v1/bus-bookings` remain intact and functional.
-
-## New REST API Endpoints
-- **Public Buses:** `GET /api/v1/buses/search`, `GET /api/v1/buses/cities`, `GET /api/v1/buses/popular`, `GET /api/v1/buses/{busId}/seats`
-- **Public Bookings & PDF:** `POST /api/v1/bookings`, `GET /api/v1/bookings/lookup`, `GET /api/v1/bookings/{bookingCode}`, `PUT /api/v1/bookings/{bookingCode}` (requires `X-Booking-Contact`), `DELETE /api/v1/bookings/{bookingCode}` (requires `X-Booking-Contact`), `POST /api/v1/bookings/{bookingCode}/cancel`, `GET /api/v1/bookings/{bookingCode}/ticket.pdf`
-- **Contact:** `POST /api/v1/contact`
-- **Admin Auth:** `POST /api/v1/admin/auth/login`, `POST /api/v1/admin/auth/logout`, `GET /api/v1/admin/auth/me`
-- **Admin Management:** `/api/v1/admin/dashboard`, `/api/v1/admin/bookings/**`, `/api/v1/admin/buses/**`, `/api/v1/admin/customers`, `/api/v1/admin/messages`
-
-## Running the Project
-1. Ensure MySQL is running with database `bus_booking_db` and credentials configured in `src/main/resources/application.properties` (`root` / `password`, port `8081`).
-2. Run from STS / Eclipse / VS Code by launching `com.example.bustravelbooking.BusTravelBookingApplication`, or via Maven:
-   ```bash
-   mvn spring-boot:run
-   ```
-3. Open `http://localhost:8081` in your browser.
-4. Default Admin Login: **Username:** `admin` | **Password:** `admin123`
-
-
-## Reports page enhancement
-The Admin Dashboard's Reports tab now includes database-backed summary cards and an all-bookings table. Administrators can search by PNR, customer name, mobile number, bus number, operator, source, or destination, and use View, Edit, Cancel, and Delete actions. Editing uses the existing seat-map validation workflow; cancellation uses the existing transactional cancellation service so reserved seats are released.
-
-The existing customer My Bookings flow is retained. It uses the project's existing PNR/mobile/email lookup and booking-contact verification for customer edit/delete operations. This project does not currently define a separate customer-account login/session model, so My Bookings is not an authenticated-account-only listing.
+<img width="1892" height="912" alt="Screenshot 2026-12-03 073151" src="https://github.com/user-attachments/assets/17120601-1919-467d-8a18-eb8ffcc5f36a" />
+<img width="1881" height="735" alt="Screenshot 2026-12-03 073056" src="https://github.com/user-attachments/assets/c80bbc0a-c7f6-42e8-8092-a3cbfa4b9a57" />
+<img width="1848" height="897" alt="Screenshot 2026-12-02 213631" src="https://github.com/user-attachments/assets/a8a89364-7cee-4757-bc80-d04d530c4b45" />
+<img width="1835" height="893" alt="Screenshot 2026-12-02 213542" src="https://github.com/user-attachments/assets/60aedbf0-52a5-484e-9947-e70314f0ab6d" />
+<img width="1778" height="902" alt="Screenshot 2026-12-02 213502" src="https://github.com/user-attachments/assets/4fee9110-a4f5-4905-9e5d-6c724f363a09" />
