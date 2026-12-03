@@ -1,4 +1,4 @@
-# RouteOne — Online Bus Ticket Booking & Fleet Management System
+# Bus Travel Online Management System
 
 An upgraded, full-stack Online Bus Ticket Booking Management System built on the existing **Spring Boot 3.3.5**, **MySQL**, **HTML5/CSS3**, **Bootstrap 5**, **Chart.js**, and **Vanilla JavaScript** architecture.
 
