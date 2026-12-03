@@ -19,8 +19,9 @@ An upgraded, full-stack Online Bus Ticket Booking Management System built on the
 - **Cancel & Permanent Delete:** Cancel bookings (status → `CANCELLED`, seats released immediately) or permanently delete records with confirmation dialogs and registered-contact verification.
 - **Manage Buses, Customers & Reports:** Full fleet CRUD, aggregated customer directory, route analytics, CSV export, and customer inquiry viewer.
 
-<img width="1892" height="912" alt="Screenshot 2026-12-03 073151" src="https://github.com/user-attachments/assets/17120601-1919-467d-8a18-eb8ffcc5f36a" />
-<img width="1881" height="735" alt="Screenshot 2026-12-03 073056" src="https://github.com/user-attachments/assets/c80bbc0a-c7f6-42e8-8092-a3cbfa4b9a57" />
-<img width="1848" height="897" alt="Screenshot 2026-12-02 213631" src="https://github.com/user-attachments/assets/a8a89364-7cee-4757-bc80-d04d530c4b45" />
-<img width="1835" height="893" alt="Screenshot 2026-12-02 213542" src="https://github.com/user-attachments/assets/60aedbf0-52a5-484e-9947-e70314f0ab6d" />
-<img width="1778" height="902" alt="Screenshot 2026-12-02 213502" src="https://github.com/user-attachments/assets/4fee9110-a4f5-4905-9e5d-6c724f363a09" />
+<img width="1778" height="902" alt="Screenshot 2026-12-02 213502" src="https://github.com/user-attachments/assets/b5a2ad6f-e245-4af1-b265-7184b5fdeb2a" />
+<img width="1835" height="893" alt="Screenshot 2026-12-02 213542" src="https://github.com/user-attachments/assets/19d5abb3-dbd3-4680-8c97-03295f0520eb" />
+<img width="1848" height="897" alt="Screenshot 2026-12-02 213631" src="https://github.com/user-attachments/assets/e820cd9b-c5f6-4a2e-884f-0ee59f56a904" />
+<img width="1881" height="735" alt="Screenshot 2026-12-03 073056" src="https://github.com/user-attachments/assets/57a02465-f8d9-4a1a-a842-bd05ddcc42f9" />
+<img width="1892" height="912" alt="Screenshot 2026-12-03 073151" src="https://github.com/user-attachments/assets/2d2ca222-64d9-41ba-8199-dc2ab01b6c01" />
+
